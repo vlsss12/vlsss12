@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">VLS Studio — Build. Research. Discover.</title>
+<desc id="desc">Dark navy geometric banner with cyan accents, a subtle grid, and VLS Studio wordmark.</desc>
+<defs>
+<linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070f1e"/><stop offset=".65" stop-color="#10243a"/><stop offset="1" stop-color="#07111e"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#27d9f4" stop-opacity=".18"/><stop offset="1" stop-color="#27d9f4" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#79c7d8" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="20" fill="url(#background)"/>
+<rect width="1200" height="300" rx="20" fill="url(#grid)"/>
+<ellipse cx="1050" cy="130" rx="340" ry="240" fill="url(#glow)"/>
+<path d="M900 36 1130 36 1164 70 1164 230 1130 264 900 264 866 230 866 70Z" fill="none" stroke="#2f6682" stroke-opacity=".52"/>
+<g transform="translate(1014 150)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-76 -68 0 -112 76 -68 76 20 0 64 -76 20Z" stroke="#38667c" stroke-width="2"/>
+<path d="M-49 -48 -49 6 0 34 49 6 49 -48 0 -76Z" stroke="#63daf0" stroke-width="2.5"/>
+<path d="M-49 -48 0 -20 49 -48M0 -20V34M-76 20 0 64 76 20M0 64V98" stroke="#78d6ee" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="0" cy="-20" r="5" fill="#8beaff" stroke="none"/><circle cx="0" cy="98" r="3" fill="#63daf0" stroke="none"/>
+</g>
+<path d="M68 57H142M68 243H113" stroke="#5ed8f2" stroke-width="3" stroke-linecap="round"/>
+<text x="68" y="128" font-family="Arial, Helvetica, sans-serif" font-size="58" letter-spacing="3.2" font-weight="700" fill="#f4f8fc">VLS <tspan fill="#70e2f5">STUDIO</tspan></text>
+<text x="70" y="177" font-family="Arial, Helvetica, sans-serif" font-size="34" letter-spacing=".1" font-weight="400" fill="#d1dfe8">Build. Research. Discover.</text>
+<text x="70" y="215" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2" fill="#91bccd">INDEPENDENT WEB3 ENGINEERING</text>
+<path d="M0 299H1200" stroke="#35b6cf" stroke-opacity=".55"/>
+</svg>
