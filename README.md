@@ -7,22 +7,7 @@
 <p><a href="https://vls-studio.vercel.app">Portfolio</a> · <a href="https://x.com/vlsss12">X</a> · <a href="https://t.me/vlsss122">Community</a></p>
 </div>
 
-## Upstream engineering contributions
-
-I contribute independently to upstream projects through focused fixes, reproducible regression tests and clearly documented compatibility constraints.
-
-| Upstream project | Contribution | Review status |
-| --- | --- | --- |
-| **Primus Core SDK** | [#21 — JSONPath traversal and array bounds](https://github.com/primus-labs/zktls-core-sdk/pull/21): 12/12 regression tests passed after the fix (5/12 before). | **Merged** into `ysm`, Dec 21, 2026 |
-| **Primus Core SDK** | [#23 — WASM initialization lifecycle](https://github.com/primus-labs/zktls-core-sdk/pull/23): 9/9 focused regressions; 69/69 selected offline tests; 15/15 bundled WASM runs. | Open · proposed |
-| **Primus JS SDK** | [#35 — XPath attribute selection](https://github.com/primus-labs/zktls-js-sdk/pull/35): 28/28 tests across 3 suites, plus TypeScript checks. | Open · proposed |
-| **TermiX TypeScript SDK** | [#6 — checkout receipts, polling and pagination](https://github.com/TermiX-official/termix-sdk-ts/pull/6): 52/52 tests on Node.js 18, 22 and 26; mock signers, no live transactions. | Open · proposed |
-| **TermiX TypeScript SDK** | [#7 — decimal input validation](https://github.com/TermiX-official/termix-sdk-ts/pull/7): 27 tests passed; type checks and package builds verified. | Open · proposed |
-| **TermiX AACP** | [#3 — deterministic WASI checker](https://github.com/TermiX-official/aacp-whitepaper/pull/3): reproducible offline Rust/WASI example with edge-case coverage. | Open · proposed |
-
-*Review status as of December 22, 2026 (UTC). Test results are the local validation reported in the linked PRs, not a claim of independent certification or upstream acceptance. See [public pull requests](https://github.com/pulls?q=is%3Apr+author%3Avlsss12+is%3Apublic) for current status.*
-
-### How I contribute
+## Engineering approach
 
 - **Reproduce first:** identify the affected revision, expected behavior and minimal failing test.
 - **Keep changes reviewable:** focused diffs, compatibility notes, no unrelated changes.
