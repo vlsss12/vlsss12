@@ -7,13 +7,6 @@
 <p><a href="https://vls-studio.vercel.app">Portfolio</a> · <a href="https://x.com/vlsss12">X</a> · <a href="https://t.me/vlsss122">Community</a></p>
 </div>
 
-## Engineering approach
-
-- **Reproduce first:** identify the affected revision, expected behavior and minimal failing test.
-- **Keep changes reviewable:** focused diffs, compatibility notes, no unrelated changes.
-- **Verify:** before/after regression tests, type checks and builds where applicable.
-- **Document scope:** distinguish local or mock validation from live behavior; report limitations without overstating impact.
-
 ## Selected builds
 
 | Project | What it does | Explore |
