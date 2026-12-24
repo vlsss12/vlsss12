@@ -1,5 +1,126 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T23:49:01.496Z",
-  "notifications": []
+  "updatedAt": "2026-12-24T11:50:43.436Z",
+  "notifications": [
+    {
+      "project": "primus",
+      "id": "news-primus-cournot-zktls-production-20261224",
+      "sourceUrl": "https://x.com/primus_labs/status/2136006182737510510",
+      "title": {
+        "en": "Cournot integrates Primus zkTLS in production",
+        "fa": "ادغام عملیاتی zkTLS پریمس در Cournot",
+        "tr": "Cournot, Primus zkTLS entegrasyonunu üretime aldı",
+        "pcm": "Cournot don integrate Primus zkTLS for production"
+      },
+      "description": {
+        "en": "Primus confirmed that Cournot has adopted zkTLS for verifiable evidence in prediction markets; Cournot says the integration is live in its Resolution Oracle.",
+        "fa": "پریمس تأیید کرد که Cournot از zkTLS برای شواهد قابل‌راستی‌آزمایی در بازارهای پیش‌بینی استفاده می‌کند؛ Cournot می‌گوید این ادغام در اوراکل حل‌وفصل آن عملیاتی شده است.",
+        "tr": "Primus, Cournot'un tahmin piyasalarında doğrulanabilir kanıt için zkTLS kullandığını doğruladı. Cournot, entegrasyonun Resolution Oracle'da canlı olduğunu belirtti.",
+        "pcm": "Primus confirm say Cournot dey use zkTLS for evidence wey people fit verify for prediction markets. Cournot say di integration don go live for im Resolution Oracle."
+      },
+      "kind": "news",
+      "publishedAt": "2026-12-24T07:48:53.697Z",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "project": "flop",
+      "id": "news-flop-first-testnet-miner-rewards-20261223",
+      "sourceUrl": "https://x.com/flop_labs/status/2135650484153381291",
+      "title": {
+        "en": "FLOP pays its first testnet miner block rewards",
+        "fa": "اولین پاداش بلوک ماینرهای تست‌نت FLOP پرداخت شد",
+        "tr": "FLOP ilk testnet madenci blok ödüllerini ödedi",
+        "pcm": "FLOP don pay first testnet miner block rewards"
+      },
+      "description": {
+        "en": "Miners who completed verified AI work in the first reward period received test FLOP and matching vouchers. Intel Gaudi 2 model serving is also supported. Test tokens are not mainnet assets.",
+        "fa": "ماینرهایی که در اولین دوره کار هوش مصنوعی تأییدشده انجام دادند، FLOP آزمایشی و ووچر متناظر دریافت کردند. ارائه مدل با Intel Gaudi 2 نیز پشتیبانی می‌شود. توکن‌های آزمایشی دارایی شبکه اصلی نیستند.",
+        "tr": "İlk ödül döneminde doğrulanmış yapay zekâ işi yapan madenciler test FLOP ve karşılık gelen kuponları aldı. Intel Gaudi 2 model sunumu da destekleniyor. Test tokenları ana ağ varlıkları değildir.",
+        "pcm": "Miners wey complete verified AI work for di first reward period collect test FLOP and matching vouchers. Intel Gaudi 2 fit serve models too. Test tokens no be mainnet assets."
+      },
+      "kind": "news",
+      "publishedAt": "2026-12-23T08:15:28.546Z",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "project": "orbinum",
+      "id": "news-orbinum-runtime28-fee-model-20261224",
+      "sourceUrl": "https://blog.orbinum.network/2026/12/24/orbinum-fee-model",
+      "title": {
+        "en": "Orbinum introduces its runtime 28 fee model",
+        "fa": "اوربینوم مدل کارمزد Runtime 28 را معرفی کرد",
+        "tr": "Orbinum runtime 28 ücret modelini tanıttı",
+        "pcm": "Orbinum introduce runtime 28 fee model"
+      },
+      "description": {
+        "en": "The official design introduces a 0.25% shielded-pool boundary fee, capped at 10,000 ORB per operation, and directs 80% of network fees and 15% of issuance to the treasury.",
+        "fa": "طبق مدل رسمی، ورود و خروج از استخر خصوصی مشمول کارمزد ۰٫۲۵٪ با سقف ۱۰٬۰۰۰ ORB در هر عملیات است؛ ۸۰٪ کارمزدهای شبکه و ۱۵٪ انتشار توکن به خزانه اختصاص می‌یابد.",
+        "tr": "Resmî tasarım, korumalı havuz giriş ve çıkışlarında işlem başına 10.000 ORB ile sınırlı %0,25 ücret getiriyor; ağ ücretlerinin %80'i ve ihraç edilen tokenların %15'i hazineye ayrılıyor.",
+        "pcm": "Di official design introduce 0.25% fee when value enter or leave di shielded pool, with 10,000 ORB max per operation. 80% of network fees and 15% of issuance go to treasury."
+      },
+      "kind": "news",
+      "publishedAt": "2026-12-23T23:13:34.451Z",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "project": "base",
+      "id": "news-base-3jane-launch-20261223",
+      "sourceUrl": "https://x.com/base/status/2135753930877378930",
+      "title": {
+        "en": "3Jane launches on Base",
+        "fa": "3Jane روی شبکه Base راه‌اندازی شد",
+        "tr": "3Jane Base üzerinde kullanıma açıldı",
+        "pcm": "3Jane don launch for Base"
+      },
+      "description": {
+        "en": "Base announced that 3Jane is live, introducing onchain credit for businesses and individuals and collateral across DeFi.",
+        "fa": "بیس اعلام کرد 3Jane فعال شده و اعتبار آنچین برای کسب‌وکارها و افراد و امکان استفاده از وثیقه در دیفای را ارائه می‌کند.",
+        "tr": "Base, 3Jane'in yayına girdiğini ve işletmeler ile bireyler için zincir üstü kredi ve DeFi genelinde teminat sunduğunu açıkladı.",
+        "pcm": "Base announce say 3Jane don go live, with onchain credit for businesses and individuals and collateral across DeFi."
+      },
+      "kind": "news",
+      "publishedAt": "2026-12-23T15:06:32.167Z",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "project": "kaisar",
+      "id": "news-kaisar-node-221-uptime-fix-20261223",
+      "sourceUrl": "https://x.com/KaisarNetwork/status/2135661690222162381",
+      "title": {
+        "en": "Kaisar recommends Node 2.2.1 to fix uptime accounting",
+        "fa": "نسخه ۲٫۲٫۱ نود Kaisar برای اصلاح ثبت ساعات آنلاین",
+        "tr": "Kaisar, çalışma süresi hesabı için Node 2.2.1'i öneriyor",
+        "pcm": "Kaisar recommend Node 2.2.1 to fix online-hours checks"
+      },
+      "description": {
+        "en": "Kaisar warns that Node 2.1.x can miss checks that verify online hours for vKAI, even when a machine appears online. Operators should update to 2.2.1 through the official app.",
+        "fa": "کایسار هشدار داد نسخه ۲٫۱.x ممکن است برخی بررسی‌های اثبات ساعات آنلاین برای vKAI را از دست بدهد، حتی اگر دستگاه آنلاین نشان داده شود. اپراتورها باید از اپ رسمی به ۲٫۲٫۱ به‌روزرسانی کنند.",
+        "tr": "Kaisar, cihaz çevrimiçi görünse bile 2.1.x sürümünde vKAI için çevrimiçi saat doğrulamalarının atlanabileceği konusunda uyardı. Operatörler resmî uygulamadan 2.2.1'e güncellemeli.",
+        "pcm": "Kaisar warn say Node 2.1.x fit miss checks wey prove online hours for vKAI, even when machine show Online. Operators suppose update to 2.2.1 through di official app."
+      },
+      "kind": "news",
+      "publishedAt": "2026-12-23T09:00:00.281Z",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "project": "variational",
+      "id": "news-variational-omni-arc-migration-faq-20261224",
+      "sourceUrl": "https://x.com/variational_io/status/2135876514046718255",
+      "title": {
+        "en": "Variational clarifies Arc migration and Circle investment",
+        "fa": "جزئیات مهاجرت Variational به Arc و سرمایه‌گذاری Circle",
+        "tr": "Variational Arc geçişini ve Circle yatırımını açıkladı",
+        "pcm": "Variational explain Arc migration and Circle investment"
+      },
+      "description": {
+        "en": "Omni will migrate to Arc in three phases without users having to close and reopen positions; Arbitrum and Ethereum deposits and withdrawals are planned to remain supported. Circle's $100M Series B investment is additional to November's $110M raise.",
+        "fa": "Omni در سه مرحله به Arc منتقل می‌شود، بدون نیاز کاربران به بستن و بازکردن مجدد موقعیت‌ها؛ طبق برنامه، واریز و برداشت از Arbitrum و Ethereum همچنان پشتیبانی می‌شود. سرمایه‌گذاری ۱۰۰ میلیون دلاری Circle در سری B جدا از جذب ۱۱۰ میلیون دلار در نوامبر است.",
+        "tr": "Omni üç aşamada Arc'a geçecek; kullanıcıların pozisyonlarını kapatıp yeniden açmaları gerekmeyecek. Arbitrum ve Ethereum yatırma ve çekme desteğinin sürmesi planlanıyor. Circle'ın 100 milyon dolarlık Seri B yatırımı, Kasım ayındaki 110 milyon dolarlık finansmana ek.",
+        "pcm": "Omni go move to Arc in three phases; users no need close and reopen positions. Dem plan to keep deposits and withdrawals from Arbitrum and Ethereum. Circle $100M Series B investment dey on top of di $110M raise wey dem announce for November."
+      },
+      "kind": "news",
+      "publishedAt": "2026-12-23T23:13:38.272Z",
+      "sourceLabel": "Official project announcement"
+    }
+  ]
 }
