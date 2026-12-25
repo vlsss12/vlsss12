@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T11:50:43.436Z",
+  "updatedAt": "2026-12-25T08:49:16.318Z",
   "notifications": [
+    {
+      "project": "flop",
+      "id": "news-flop-testnet-miner-fee-topup-20261225",
+      "sourceUrl": "https://x.com/flop_labs/status/2136341302262542754",
+      "title": {
+        "en": "FLOP funds transaction fees for nearly 3,000 testnet miners",
+        "fa": "FLOP هزینه تراکنش نزدیک به ۳٬۰۰۰ ماینر تست‌نت را تأمین کرد",
+        "tr": "FLOP yaklaşık 3.000 testnet madencisinin işlem ücretlerini karşıladı",
+        "pcm": "FLOP fund transaction fees for nearly 3,000 testnet miners"
+      },
+      "description": {
+        "en": "FLOP Labs added test FLOP to miner wallets for fees, with no claim required. The team says fees do not reduce vouchers; network upgrades to lower fees are planned. Test balances have no monetary value, and airdrop eligibility rules apply.",
+        "fa": "تیم FLOP برای پوشش کارمزد، توکن آزمایشی به کیف پول ماینرها واریز کرد؛ نیازی به دریافت دستی نیست. طبق اعلام تیم، کارمزد از ووچرها کم نمی‌شود و ارتقای شبکه برای کاهش کارمزد برنامه‌ریزی شده است. موجودی آزمایشی ارزش پولی ندارد و شرایط واجد صلاحیت ایردراپ اعمال می‌شود.",
+        "tr": "FLOP Labs işlem ücretleri için madenci cüzdanlarına test FLOP ekledi; talep gerekmiyor. Ekibe göre ücretler kuponları azaltmıyor ve ücretleri düşürmek için ağ yükseltmeleri planlanıyor. Test bakiyelerinin parasal değeri yoktur; airdrop uygunluk koşulları geçerlidir.",
+        "pcm": "FLOP Labs add test FLOP to miner wallets for fees; no need to claim. Di team say fees no reduce vouchers, and dem plan network upgrades to lower fees. Test balances no get money value; airdrop eligibility rules still apply."
+      },
+      "kind": "news",
+      "publishedAt": "2026-12-25T06:00:00Z",
+      "sourceLabel": "Official project announcement"
+    },
     {
       "project": "primus",
       "id": "news-primus-cournot-zktls-production-20261224",
