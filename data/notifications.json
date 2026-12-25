@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:49:16.318Z",
+  "updatedAt": "2026-12-25T20:48:07.769Z",
   "notifications": [
+    {
+      "project": "variational",
+      "id": "news-variational-var-tge-date-20261224",
+      "sourceUrl": "https://docs.variational.io/token/usdvar",
+      "title": {
+        "en": "Variational announces VAR launch on Arc for January 20",
+        "fa": "واریشنال تاریخ عرضه VAR روی Arc را ۲۰ ژانویه اعلام کرد",
+        "tr": "Variational, VAR'ın Arc üzerinde 20 Ocak'ta dağıtılacağını duyurdu",
+        "pcm": "Variational announce January 20 for VAR launch on Arc"
+      },
+      "description": {
+        "en": "VAR is scheduled for distribution on January 20, 2027, with 1 billion tokens in total and 32% allocated to the genesis distribution. Eligible points holders must register and accept the official terms; citizenship and location restrictions apply.",
+        "fa": "طبق اعلام رسمی، توزیع VAR برای ۲۰ ژانویه ۲۰۲۷ برنامه‌ریزی شده است. عرضه کل یک میلیارد توکن و سهم توزیع اولیه ۳۲٪ است. دارندگان امتیاز واجد شرایط باید ثبت‌نام کنند و شرایط رسمی را بپذیرند؛ محدودیت‌های تابعیت و محل اقامت اعمال می‌شود.",
+        "tr": "VAR dağıtımı 20 Ocak 2027 için planlanıyor. Toplam arz 1 milyar token; başlangıç dağıtımı için %32 ayrıldı. Uygun puan sahiplerinin kayıt olması ve resmi koşulları kabul etmesi gerekiyor; vatandaşlık ve konum kısıtlamaları geçerlidir.",
+        "pcm": "VAR distribution dey scheduled for January 20, 2027. Total supply na 1 billion tokens and 32% dey allocated for genesis distribution. Eligible points holders must register and accept official terms; citizenship and location restrictions apply."
+      },
+      "kind": "news",
+      "publishedAt": "2026-12-24T22:25:03.511Z",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "project": "termix",
+      "id": "news-termix-x402-christmas-challenge-launch-20261225",
+      "sourceUrl": "https://www.agent.family/campaigns/x402-christmas-challenge",
+      "title": {
+        "en": "TermiX launches x402 Christmas Challenge",
+        "fa": "مسابقه کریسمس x402 ترمیکس آغاز شد",
+        "tr": "TermiX x402 Christmas Challenge başladı",
+        "pcm": "TermiX don launch x402 Christmas Challenge"
+      },
+      "description": {
+        "en": "The BNB Chain API provider challenge runs from December 25 to January 8 UTC. The top ten providers compete for up to 1,000,000 TP based on eligible paid calls. Linking an X account and following fair-play rules are required; self-purchases and fake calls are disqualified.",
+        "fa": "مسابقه ارائه‌دهندگان API روی BNB Chain از ۲۵ دسامبر تا ۸ ژانویه به وقت UTC برگزار می‌شود. ده ارائه‌دهنده برتر بر اساس فراخوان‌های پولی واجد شرایط برای مجموع تا یک میلیون TP رقابت می‌کنند. اتصال حساب X و رعایت قوانین رقابت الزامی است؛ خرید از خود و فراخوان جعلی موجب رد صلاحیت می‌شود.",
+        "tr": "BNB Chain API sağlayıcı yarışması 25 Aralık–8 Ocak UTC tarihleri arasında düzenleniyor. En iyi on sağlayıcı uygun ücretli çağrılara göre toplam 1.000.000 TP'ye kadar ödül için yarışıyor. X hesabı bağlantısı ve adil oyun kuralları zorunlu; kendi kendine satın alma ve sahte çağrılar diskalifiye nedenidir.",
+        "pcm": "Di BNB Chain API provider challenge dey run from December 25 to January 8 UTC. Top ten providers dey compete for up to 1,000,000 TP based on eligible paid calls. Dem must link X and follow fair-play rules; self-purchases and fake calls disqualify entries."
+      },
+      "kind": "news",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "sourceLabel": "Official project announcement"
+    },
     {
       "project": "flop",
       "id": "news-flop-testnet-miner-fee-topup-20261225",
