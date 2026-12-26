@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T20:48:07.769Z",
+  "updatedAt": "2026-12-26T05:48:11.713Z",
   "notifications": [
     {
       "project": "variational",
@@ -180,6 +180,26 @@
       },
       "kind": "news",
       "publishedAt": "2026-12-23T23:13:38.272Z",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "project": "arcus",
+      "id": "news-arcus-real-world-rewards-winners-20261223",
+      "sourceUrl": "https://arcus.xyz/blog/real-world-rewards-rwa-trading-competition-winners",
+      "title": {
+        "en": "Arcus announces Real World Rewards competition results",
+        "fa": "نتایج مسابقه Real World Rewards آرکوس اعلام شد",
+        "tr": "Arcus, Real World Rewards yarışmasının sonuçlarını açıkladı",
+        "pcm": "Arcus don announce Real World Rewards competition results"
+      },
+      "description": {
+        "en": "Arcus published the winners of the completed RWA perps competition. The project reports over $1.1B in RWA volume and more than 400 first-time RWA traders during the event. The $20,000 cash plus 20,000 points prize pool is scheduled for distribution by the end of 2026.",
+        "fa": "آرکوس برندگان مسابقه پایان‌یافته معاملات دائمی دارایی‌های واقعی را اعلام کرد. طبق گزارش پروژه، حجم معاملات این دوره بیش از ۱٫۱ میلیارد دلار بود و بیش از ۴۰۰ نفر برای اولین بار در بازار RWA معامله کردند. توزیع جایزه ۲۰ هزار دلار و ۲۰ هزار امتیاز تا پایان ۲۰۲۶ برنامه‌ریزی شده است.",
+        "tr": "Arcus, tamamlanan RWA vadeli işlem yarışmasının kazananlarını açıkladı. Proje etkinlikte 1,1 milyar doları aşan RWA hacmi ve ilk kez RWA işlemi yapan 400'den fazla kullanıcı bildirdi. 20.000 dolar ve 20.000 puanlık ödül havuzunun 2026 sonuna kadar dağıtılması planlanıyor.",
+        "pcm": "Arcus publish winners for di RWA perps competition wey don end. Di project report over $1.1B RWA volume and more than 400 people wey trade RWA for di first time. Dem plan to share $20,000 cash plus 20,000 points by end of 2026."
+      },
+      "kind": "news",
+      "publishedAt": "2026-12-23T00:00:00Z",
       "sourceLabel": "Official project announcement"
     }
   ]
