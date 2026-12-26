@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T11:48:51.595Z",
+  "updatedAt": "2026-12-26T15:07:31.486Z",
   "notifications": [
     {
       "project": "variational",
@@ -241,6 +241,26 @@
       "publishedAt": "2026-12-25T06:49:00Z",
       "sourceUrl": "https://github.com/flop-labs/network/releases/tag/cli%2Fv0.14.0",
       "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-flop-testnet-apple-silicon-model-serving-20261226",
+      "kind": "news",
+      "project": "flop",
+      "title": {
+        "en": "FLOP Testnet adds Apple Silicon model serving",
+        "fa": "FLOP Testnet پشتیبانی از اجرای مدل روی مک را اضافه کرد",
+        "tr": "FLOP Testnet Apple Silicon Mac desteğini ekledi",
+        "pcm": "FLOP Testnet add Apple Silicon Mac model serving"
+      },
+      "description": {
+        "en": "The December 26 testnet installer supports early-stage serving on dedicated Apple Silicon Macs running macOS 27 or later. The default Qwen4-35B model requires at least 128 GB memory; smaller approved Qwen models are available. A stable public HTTPS endpoint, model-fit checks and reviewed sponsorship are required. Testnet work and rewards are not guaranteed.",
+        "fa": "نصب‌کننده تست‌نت ۲۶ دسامبر، اجرای آزمایشی مدل روی مک اختصاصی Apple Silicon با macOS 27 یا جدیدتر را پشتیبانی می‌کند. مدل پیش‌فرض Qwen4-35B حداقل ۱۲۸ گیگابایت حافظه می‌خواهد؛ مدل‌های کوچک‌تر تأییدشده Qwen هم موجودند. آدرس HTTPS عمومی پایدار، آزمون سازگاری مدل و بررسی اسپانسرینگ لازم است. دریافت کار و پاداش تضمین‌شده نیست.",
+        "tr": "26 Aralık testnet yükleyicisi, macOS 27 veya üzerini çalıştıran özel Apple Silicon Mac’lerde erken aşama model sunumunu destekliyor. Varsayılan Qwen4-35B en az 128 GB bellek gerektiriyor; daha küçük onaylı Qwen modelleri mevcut. Kararlı bir genel HTTPS uç noktası, model uyumluluk testi ve sponsorluk incelemesi gerekiyor. İş ve ödül garanti edilmiyor.",
+        "pcm": "Di December 26 testnet installer support early model serving for dedicated Apple Silicon Mac wey dey run macOS 27 or newer. Di default Qwen4-35B need at least 128 GB memory; smaller approved Qwen models dey available. Stable public HTTPS endpoint, model fit test and sponsorship review dey required. Dem no guarantee work or rewards."
+      },
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "sourceUrl": "https://docs.flop.network/docs/run-miner?network=testnet",
+      "sourceLabel": "Official FLOP Testnet miner guide"
     }
   ]
 }
