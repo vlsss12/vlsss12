@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T05:48:11.713Z",
+  "updatedAt": "2026-12-26T11:48:51.595Z",
   "notifications": [
     {
       "project": "variational",
@@ -200,6 +200,46 @@
       },
       "kind": "news",
       "publishedAt": "2026-12-23T00:00:00Z",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-flop-sdk-0190-20261223",
+      "kind": "news",
+      "project": "flop",
+      "title": {
+        "en": "FLOP releases SDK 0.19.0 with session compatibility changes",
+        "fa": "نسخه ۰٫۱۹٫۰ SDK فلوپ با تغییرات سازگاری نشست منتشر شد",
+        "tr": "FLOP, oturum uyumluluğu değişiklikleriyle SDK 0.19.0'ı yayımladı",
+        "pcm": "FLOP release SDK 0.19.0 with changes to session compatibility"
+      },
+      "description": {
+        "en": "The official SDK release makes the 32-byte session key mandatory for pinned session requests, expands testnet model verification, and improves handling of session closure. Developers using older JavaScript wrappers need to update their integration.",
+        "fa": "این نسخه رسمی برای درخواست‌های نشست پین‌شده کلید ۳۲ بایتی نشست را الزامی می‌کند، راستی‌آزمایی مدل‌های تست‌نت را گسترش می‌دهد و پایان نشست را بهتر مدیریت می‌کند. توسعه‌دهندگان استفاده‌کننده از رابط جاوااسکریپت قدیمی باید ادغام خود را به‌روزرسانی کنند.",
+        "tr": "Resmî SDK sürümü sabitlenmiş oturum istekleri için 32 baytlık oturum anahtarını zorunlu kılıyor, testnet model doğrulamasını genişletiyor ve oturum kapatma işlemini iyileştiriyor. Eski JavaScript sarmalayıcılarını kullanan geliştiricilerin entegrasyonlarını güncellemesi gerekiyor.",
+        "pcm": "Di official SDK release make 32-byte session key compulsory for pinned session requests, expand testnet model verification and improve session closure. Developers wey use older JavaScript wrappers need update their integration."
+      },
+      "publishedAt": "2026-12-23T17:21:00Z",
+      "sourceUrl": "https://github.com/flop-labs/network/releases/tag/sdk%2Fv0.19.0",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-flop-cli-0140-20261225",
+      "kind": "news",
+      "project": "flop",
+      "title": {
+        "en": "FLOP CLI 0.14.0 improves testnet validator registration",
+        "fa": "نسخه ۰٫۱۴٫۰ CLI فلوپ ثبت اعتبارسنج تست‌نت را بهبود می‌دهد",
+        "tr": "FLOP CLI 0.14.0 testnet doğrulayıcı kaydını iyileştiriyor",
+        "pcm": "FLOP CLI 0.14.0 improve testnet validator registration"
+      },
+      "description": {
+        "en": "The new official CLI includes an updated testnet validator bundle, fixes registration calls that could expire when blocks were full, and expands supported model onboarding checks.",
+        "fa": "نسخه رسمی جدید CLI شامل بسته به‌روز اعتبارسنج تست‌نت، اصلاح مشکل انقضای درخواست‌های ثبت در زمان پر بودن بلوک‌ها و گسترش بررسی‌های آماده‌سازی مدل است.",
+        "tr": "Yeni resmî CLI, güncellenmiş bir testnet doğrulayıcı paketi içeriyor, bloklar doluyken süresi dolabilen kayıt çağrılarını düzeltiyor ve model ekleme kontrollerini genişletiyor.",
+        "pcm": "Di new official CLI include updated testnet validator bundle, fix registration calls wey fit expire when blocks full, and expand checks for model onboarding."
+      },
+      "publishedAt": "2026-12-25T06:49:00Z",
+      "sourceUrl": "https://github.com/flop-labs/network/releases/tag/cli%2Fv0.14.0",
       "sourceLabel": "Official project announcement"
     }
   ]
