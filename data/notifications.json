@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T15:07:31.486Z",
+  "updatedAt": "2026-12-27T10:03:50.320Z",
   "notifications": [
     {
       "project": "variational",
@@ -261,6 +261,26 @@
       "publishedAt": "2026-12-26T00:00:00Z",
       "sourceUrl": "https://docs.flop.network/docs/run-miner?network=testnet",
       "sourceLabel": "Official FLOP Testnet miner guide"
+    },
+    {
+      "id": "news-iceroot-root-genesis-plan-revised-20261223",
+      "kind": "news",
+      "project": "iceroot",
+      "title": {
+        "en": "IceRoot revises the proposed ROOT genesis distribution",
+        "fa": "IceRoot برنامه پیشنهادی توزیع اولیه ROOT را تغییر داد",
+        "tr": "IceRoot önerilen ROOT başlangıç dağılımını güncelledi",
+        "pcm": "IceRoot change the proposed ROOT genesis distribution"
+      },
+      "description": {
+        "en": "The official December 23 update proposes 20M ROOT for testnet and launch participation and 20M for developers, out of 100M initial ROOT. No founder/team allocation. The plan is provisional; individual rewards are not yet defined.",
+        "fa": "طبق به‌روزرسانی رسمی ۲۳ دسامبر، از ۱۰۰ میلیون ROOT اولیه، ۲۰ میلیون برای مشارکت تست‌نت و راه‌اندازی و ۲۰ میلیون برای توسعه‌دهندگان پیشنهاد شده است. سهم تیم و بنیان‌گذاران صفر است. طرح هنوز نهایی نشده و پاداش هر فرد تعیین نشده است.",
+        "tr": "23 Aralık tarihli resmi güncellemeye göre, başlangıçtaki 100 milyon ROOT içinden testnet ve lansman katılımına 20 milyon, geliştiricilere 20 milyon ayrılması öneriliyor. Kurucu/ekip payı yok. Plan geçici; kişi başına ödüller henüz belirlenmedi.",
+        "pcm": "For di official December 23 update, dem propose 20 million ROOT for testnet and launch participation and 20 million for developers, from 100 million initial ROOT. No founder or team share. Di plan never final; individual rewards never dey set."
+      },
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "sourceUrl": "https://iceroot.com/blog/introducing-iceroot",
+      "sourceLabel": "Official project announcement"
     }
   ]
 }
