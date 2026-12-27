@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T15:00:44.105Z",
+  "updatedAt": "2026-12-27T21:16:43.230Z",
   "notifications": [
     {
       "project": "variational",
@@ -401,6 +401,26 @@
       "publishedAt": "2026-12-24T00:00:00Z",
       "sourceUrl": "https://t.me/Arcus_xyz/198",
       "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-krain-listing-quality-review-xp-20261226",
+      "project": "krain",
+      "kind": "news",
+      "publishedAt": "2026-12-26T16:10:12.489Z",
+      "sourceUrl": "https://x.com/krain_ai/status/2136857118066008347",
+      "sourceLabel": "Official project announcement",
+      "title": {
+        "en": "KRAIN tightens app listing review and XP rules",
+        "fa": "KRAIN بررسی فهرست ابزارها و قواعد XP را سخت‌گیرانه‌تر کرد",
+        "tr": "KRAIN uygulama listeleme incelemesini ve XP kurallarını sıkılaştırdı",
+        "pcm": "KRAIN tighten app listing review and XP rules"
+      },
+      "description": {
+        "en": "KRAIN confirmed that dead, parked or mismatched app websites now go to manual review and XP from rejected listings is revoked. The changelog also says archived listings cannot be resubmitted for fresh XP. Submit only original, quality apps.",
+        "fa": "KRAIN تأیید کرد سایت‌های غیرفعال، پارک‌شده یا نامرتبط به بررسی انسانی می‌روند و XP فهرست‌های ردشده پس گرفته می‌شود. گزارش تغییرات می‌گوید موارد آرشیوشده نیز برای XP جدید قابل ارسال مجدد نیستند. فقط ابزارهای تازه و معتبر ثبت کنید.",
+        "tr": "KRAIN, çalışmayan, park edilmiş veya eşleşmeyen sitelerin manuel incelemeye yönlendirileceğini ve reddedilen listelemelerin XP'sinin geri alınacağını doğruladı. Değişiklik kaydı arşivlenmiş listelemelerin yeni XP için yeniden gönderilemeyeceğini de belirtiyor. Yalnızca özgün, kaliteli uygulamalar gönder.",
+        "pcm": "KRAIN confirm dead, parked or mismatched sites go for manual review; XP from rejected listings go back. Changelog say archived apps no fit resubmit for new XP. Submit only original and quality apps."
+      }
     }
   ]
 }
