@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T14:00:48.787Z",
+  "updatedAt": "2026-12-27T15:00:44.105Z",
   "notifications": [
     {
       "project": "variational",
@@ -380,6 +380,26 @@
       },
       "publishedAt": "2026-12-23T21:56:49.386Z",
       "sourceUrl": "https://x.com/quipnetwork/status/2135857182977802361",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-arcus-order-cancellation-update-20261224",
+      "kind": "news",
+      "project": "arcus",
+      "title": {
+        "en": "Arcus plans order cancellation update for December 28",
+        "fa": "Arcus تغییر لغو سفارش‌ها را برای ۲۸ دسامبر برنامه‌ریزی کرد",
+        "tr": "Arcus, emir iptali güncellemesini 28 Aralık için planlıyor",
+        "pcm": "Arcus plan order cancellation update for December 28"
+      },
+      "description": {
+        "en": "Announced December 24: revised perpetual order cancellation rules are live on testnet. Mainnet rollout is expected December 28 at 22:00 UTC. IOC/FOK orders will not be cancelable, and matching can occur before pending cancellations for delayed orders. This is a planned rollout, not confirmed mainnet activation.",
+        "fa": "اطلاعیهٔ ۲۴ دسامبر: قوانین جدید لغو سفارش معاملات دائمی روی تست‌نت فعال است؛ انتشار روی مین‌نت برای ۲۸ دسامبر ساعت ۲۲:۰۰ UTC پیش‌بینی شده. سفارش‌های IOC/FOK قابل لغو نخواهند بود و سفارش‌های دارای تأخیر ممکن است پیش از اعمال لغو اجرا شوند. فعال‌شدن مین‌نت هنوز تأیید نشده است.",
+        "tr": "24 Aralık duyurusu: sürekli vadeli emirlerin yeni iptal kuralları testnet'te yayında. Ana ağ geçişi 28 Aralık 22:00 UTC için bekleniyor. IOC/FOK emirleri iptal edilemeyecek; gecikmeli emirler bekleyen iptallerden önce eşleşebilir. Ana ağ aktivasyonu henüz doğrulanmadı.",
+        "pcm": "December 24 announcement: new perp order cancellation rules don dey live for testnet. Dem expect mainnet update on December 28, 22:00 UTC. IOC/FOK orders no go fit cancel, and delayed orders fit match before pending cancellation. Mainnet activation never confirm."
+      },
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "sourceUrl": "https://t.me/Arcus_xyz/198",
       "sourceLabel": "Official project announcement"
     }
   ]
