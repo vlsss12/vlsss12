@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:00:52.439Z",
+  "updatedAt": "2026-12-27T14:00:48.787Z",
   "notifications": [
     {
       "project": "variational",
@@ -361,6 +361,26 @@
       "publishedAt": "2026-12-24T00:00:00Z",
       "sourceUrl": "https://docs.iceroot.com/network/status/",
       "sourceLabel": "Official IceRoot network status"
+    },
+    {
+      "id": "news-quip-quantum-echoes-free-reveals-20261223",
+      "kind": "news",
+      "project": "quip",
+      "title": {
+        "en": "Quip covers Quantum Echoes reveal fees through January 31",
+        "fa": "Quip هزینهٔ Reveal توکن‌های Quantum Echoes را تا ۳۱ ژانویه می‌پردازد",
+        "tr": "Quip, Quantum Echoes açma ücretlerini 31 Ocak'a kadar karşılıyor",
+        "pcm": "Quip dey cover Quantum Echoes reveal fees reach January 31"
+      },
+      "description": {
+        "en": "The December 23 announcement covers gas and quantum randomness (QVRF) fees until January 31, 2027 for holders revealing existing Quantum Echoes collectibles. This is not a new token airdrop or promise of monetary rewards.",
+        "fa": "طبق اطلاعیهٔ ۲۳ دسامبر، هزینهٔ گس و تصادفی‌سازی کوانتومی (QVRF) برای نمایان‌کردن کلکسیون‌های Quantum Echoes موجود تا ۳۱ ژانویهٔ ۲۰۲۷ پوشش داده می‌شود. این ایردراپ توکن جدید یا تضمین پاداش مالی نیست.",
+        "tr": "23 Aralık duyurusuna göre mevcut Quantum Echoes koleksiyonlarını açan sahiplerin gas ve kuantum rastgelelik (QVRF) ücretleri 31 Ocak 2027'ye kadar karşılanıyor. Bu yeni bir token airdrop'u veya parasal ödül garantisi değil.",
+        "pcm": "For December 23 announcement, Quip say e go cover gas and quantum randomness (QVRF) fees until January 31, 2027 for people wey already hold Quantum Echoes and wan reveal am. E no be new token airdrop or promise of money."
+      },
+      "publishedAt": "2026-12-23T21:56:49.386Z",
+      "sourceUrl": "https://x.com/quipnetwork/status/2135857182977802361",
+      "sourceLabel": "Official project announcement"
     }
   ]
 }
