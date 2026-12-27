@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T10:36:50.371Z",
+  "updatedAt": "2026-12-27T10:55:11.421Z",
   "notifications": [
     {
       "project": "variational",
@@ -321,6 +321,26 @@
       "publishedAt": "2026-12-23T10:19:00Z",
       "sourceUrl": "https://dydx.forum/t/arcus-foundation-funding-dydx-community-arcus-token-allocation/5417/5",
       "sourceLabel": "Official Arcus Foundation governance update"
+    },
+    {
+      "id": "news-ghostdrive-community-builders-airdrop-20261226",
+      "kind": "news",
+      "project": "ghostdrive",
+      "title": {
+        "en": "GhostDrive outlines March 6 community builders airdrop",
+        "fa": "گوست‌درایو برنامه ایردراپ سازندگان جامعه برای ۶ مارس را اعلام کرد",
+        "tr": "GhostDrive, topluluk geliştiricileri için 6 Mart airdrop planını açıkladı",
+        "pcm": "GhostDrive announce March 6 community builders airdrop plan"
+      },
+      "description": {
+        "en": "The official GitHub announcement plans a March 6, 2027 airdrop for accepted, verified contributions, with nine-month vesting. Amounts and final rules are undecided. Genuine contributors may provide a Base wallet they control in the official issue; there is no claim site or payment requirement.",
+        "fa": "طبق اطلاعیه رسمی گیت‌هاب، ایردراپ مشارکت‌های پذیرفته‌شده و تأییدشده برای ۶ مارس ۲۰۲۷ برنامه‌ریزی شده و توکن‌ها طی ۹ ماه آزاد می‌شوند. مبلغ و قواعد نهایی هنوز مشخص نیست. مشارکت‌کنندگان واقعی می‌توانند آدرس عمومی کیف پول تحت کنترل خود روی Base را در ایشوی رسمی ثبت کنند؛ سایت دریافت توکن یا پرداخت وجود ندارد.",
+        "tr": "Resmi GitHub duyurusuna göre, kabul edilmiş ve doğrulanmış katkılar için 6 Mart 2027 airdrop'u planlanıyor; tokenlar 9 ayda hak edilecek. Miktarlar ve son kurallar henüz belirlenmedi. Gerçek katkıcılar resmi issue üzerinden kontrol ettikleri Base cüzdan adresini paylaşabilir; claim sitesi veya ödeme şartı yok.",
+        "pcm": "Official GitHub announcement plan airdrop for March 6, 2027 for accepted, verified contributions, with nine-month vesting. Amount and final rules never set. Genuine contributors fit share Base wallet address wey dem control for official issue; no claim site or payment dey."
+      },
+      "publishedAt": "2026-12-26T09:56:28Z",
+      "sourceUrl": "https://github.com/NeyraLabs/ghostdrive/issues/1061",
+      "sourceLabel": "Official project GitHub announcement"
     }
   ]
 }
