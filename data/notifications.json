@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T10:31:24.104Z",
+  "updatedAt": "2026-12-27T10:36:50.371Z",
   "notifications": [
     {
       "project": "variational",
@@ -301,6 +301,26 @@
       "publishedAt": "2026-12-24T12:45:00Z",
       "sourceUrl": "https://x.com/metricxyz/status/2136080722129785272",
       "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-arcus-foundation-dydx-grant-agreement-20261223",
+      "kind": "news",
+      "project": "arcus",
+      "title": {
+        "en": "Arcus signs $3M USDC funding agreement with dYdX Treasury subDAO",
+        "fa": "Arcus توافق تأمین مالی ۳ میلیون USDC با خزانه dYdX را امضا کرد",
+        "tr": "Arcus, dYdX hazine subDAO'su ile 3 milyon USDC finansman anlaşması imzaladı",
+        "pcm": "Arcus sign 3 million USDC funding agreement with dYdX Treasury subDAO"
+      },
+      "description": {
+        "en": "The foundation confirmed on December 23 that governance approved the text proposal and a binding agreement was signed. A separate $2M USDC insurance-fund vote is planned for January 4, 2027. This is governance grant funding, not equity investment; cash transfer was not confirmed in the update.",
+        "fa": "فاندیشن در ۲۳ دسامبر تأیید کرد که پیشنهاد حکمرانی تصویب و توافق الزام‌آور امضا شده است. رأی جداگانه برای ۲ میلیون USDC از صندوق بیمه، برای ۴ ژانویه ۲۰۲۷ برنامه‌ریزی شده. این حمایت مالی حکمرانی است، نه سرمایه‌گذاری سهامی؛ انتقال وجه در اطلاعیه تأیید نشده.",
+        "tr": "Vakıf 23 Aralık'ta yönetişim metin teklifinin onaylandığını ve bağlayıcı anlaşmanın imzalandığını doğruladı. Sigorta fonundan ayrı 2 milyon USDC oylaması 4 Ocak 2027 için planlanıyor. Bu bir yönetişim hibesi, öz sermaye yatırımı değil; güncelleme nakit transferini doğrulamadı.",
+        "pcm": "Foundation confirm for December 23 say governance approve di text proposal and dem sign binding agreement. Dem plan separate 2 million USDC insurance fund vote for January 4, 2027. Na governance grant, no be equity investment; dem never confirm transfer for di update."
+      },
+      "publishedAt": "2026-12-23T10:19:00Z",
+      "sourceUrl": "https://dydx.forum/t/arcus-foundation-funding-dydx-community-arcus-token-allocation/5417/5",
+      "sourceLabel": "Official Arcus Foundation governance update"
     }
   ]
 }
