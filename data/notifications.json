@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T10:55:11.421Z",
+  "updatedAt": "2026-12-27T12:00:52.439Z",
   "notifications": [
     {
       "project": "variational",
@@ -341,6 +341,26 @@
       "publishedAt": "2026-12-26T09:56:28Z",
       "sourceUrl": "https://github.com/NeyraLabs/ghostdrive/issues/1061",
       "sourceLabel": "Official project GitHub announcement"
+    },
+    {
+      "id": "news-iceroot-heartwood-testnet-v022-recovery-20261224",
+      "project": "iceroot",
+      "kind": "news",
+      "title": {
+        "en": "IceRoot releases Heartwood Core v0.2.2-testnet.1",
+        "fa": "آیس‌روت نسخه v0.2.2-testnet.1 نود Heartwood را منتشر کرد",
+        "tr": "IceRoot, Heartwood Core v0.2.2-testnet.1 sürümünü yayımladı",
+        "pcm": "IceRoot release Heartwood Core v0.2.2-testnet.1"
+      },
+      "description": {
+        "en": "The December 24 release resolves node file-descriptor and restart issues and helps the testnet resume after a standstill when enough validator hosts upgrade. Applies to relays, sentries, forgers and indexers; no consensus change, activation height, deadline or index rebuild.",
+        "fa": "نسخه ۲۴ دسامبر مشکلات منابع فایل و راه‌اندازی مجدد نود را رفع می‌کند و پس از به‌روزرسانی تعداد کافی از اعتبارسنج‌ها به بازیابی تست‌نت کمک می‌کند. برای رله‌ها، sentry، forger و indexer است؛ تغییر اجماع، ارتفاع فعال‌سازی، مهلت یا بازسازی ایندکس ندارد.",
+        "tr": "24 Aralık sürümü, düğüm dosya tanımlayıcısı ve yeniden başlatma sorunlarını gideriyor; yeterli doğrulayıcı güncellendiğinde testnet'in duraklama sonrası ilerlemesine yardımcı oluyor. Relay, sentry, forger ve indexer için; konsensüs değişikliği, aktivasyon yüksekliği, son tarih veya indeks yeniden oluşturma yok.",
+        "pcm": "December 24 release fix node file-limit and restart problems, and help testnet move again after enough validator hosts upgrade. Na for relays, sentries, forgers and indexers; no consensus change, activation height, deadline or index rebuild."
+      },
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "sourceUrl": "https://docs.iceroot.com/network/status/",
+      "sourceLabel": "Official IceRoot network status"
     }
   ]
 }
