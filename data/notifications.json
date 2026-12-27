@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T10:03:50.320Z",
+  "updatedAt": "2026-12-27T10:31:24.104Z",
   "notifications": [
     {
       "project": "variational",
@@ -280,6 +280,26 @@
       },
       "publishedAt": "2026-12-23T00:00:00Z",
       "sourceUrl": "https://iceroot.com/blog/introducing-iceroot",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-metric-frax-flowdesk-stock-markets-20261224",
+      "kind": "news",
+      "project": "metric",
+      "title": {
+        "en": "Metric adds frxUSD markets for tokenized stocks",
+        "fa": "متریک بازارهای سهام توکنیزه‌شده با frxUSD را اضافه کرد",
+        "tr": "Metric, tokenlaştırılmış hisseler için frxUSD piyasalarını ekledi",
+        "pcm": "Metric add frxUSD markets for tokenized stocks"
+      },
+      "description": {
+        "en": "Metric and Frax announced new Ethereum markets curated by Flowdesk, including six xStocks assets paired with frxUSD. This is a product integration, not a token launch or airdrop.",
+        "fa": "Metric و Frax از بازارهای جدید اتریوم با مدیریت Flowdesk خبر دادند؛ شامل شش دارایی xStocks در جفت frxUSD. این یک توسعه محصول است، نه عرضه توکن یا ایردراپ.",
+        "tr": "Metric ve Frax, Flowdesk tarafından yönetilen ve altı xStocks varlığını frxUSD ile eşleştiren yeni Ethereum piyasalarını duyurdu. Bu bir ürün entegrasyonudur; token lansmanı veya airdrop değildir.",
+        "pcm": "Metric and Frax announce new Ethereum markets wey Flowdesk dey curate, including six xStocks assets paired with frxUSD. Na product integration, no be token launch or airdrop."
+      },
+      "publishedAt": "2026-12-24T12:45:00Z",
+      "sourceUrl": "https://x.com/metricxyz/status/2136080722129785272",
       "sourceLabel": "Official project announcement"
     }
   ]
