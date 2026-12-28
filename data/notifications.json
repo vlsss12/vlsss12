@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:16:43.230Z",
+  "updatedAt": "2026-12-28T10:32:44.851Z",
   "notifications": [
     {
       "project": "variational",
@@ -421,6 +421,26 @@
         "tr": "KRAIN, çalışmayan, park edilmiş veya eşleşmeyen sitelerin manuel incelemeye yönlendirileceğini ve reddedilen listelemelerin XP'sinin geri alınacağını doğruladı. Değişiklik kaydı arşivlenmiş listelemelerin yeni XP için yeniden gönderilemeyeceğini de belirtiyor. Yalnızca özgün, kaliteli uygulamalar gönder.",
         "pcm": "KRAIN confirm dead, parked or mismatched sites go for manual review; XP from rejected listings go back. Changelog say archived apps no fit resubmit for new XP. Submit only original and quality apps."
       }
+    },
+    {
+      "id": "news-ammora-sdk-builder-program-launch-20261228",
+      "kind": "news",
+      "project": "ammora",
+      "title": {
+        "en": "Ammora launches its SDK Builder Program",
+        "fa": "Ammora برنامهٔ SDK Builder را راه‌اندازی کرد",
+        "tr": "Ammora SDK Builder Programı'nı başlattı",
+        "pcm": "Ammora launch im SDK Builder Program"
+      },
+      "description": {
+        "en": "Ammora opened launchpad building on GIWA Sepolia (chain 91342) using SDK v0.4.4. Approved builders may qualify for features, follow missions and performance rewards. Builder Code or mission eligibility requires an owned custom domain and active public project X account. Mainnet is pending; rewards and token allocations are not guaranteed.",
+        "fa": "Ammora امکان ساخت لانچ‌پد روی تست‌نت GIWA Sepolia (شبکهٔ ۹۱۳۴۲) را با SDK نسخهٔ ۰٫۴٫۴ فعال کرد. سازنده‌های تأییدشده ممکن است واجد شرایط معرفی، مأموریت دنبال‌کردن و پاداش عملکرد شوند. دامنهٔ اختصاصی تحت مالکیت تیم و حساب عمومی فعال پروژه در X از شرایط Builder Code یا پاداش مأموریت است. مین‌نت هنوز آماده نیست و پاداش یا سهم توکن تضمین نشده است.",
+        "tr": "Ammora, SDK v0.4.4 ile GIWA Sepolia test ağında (zincir 91342) launchpad oluşturmayı açtı. Onaylanan geliştiriciler tanıtım, takip görevleri ve performans ödülleri için değerlendirilebilir. Builder Code veya görev uygunluğu için ekibin kendi özel alan adı ve aktif herkese açık proje X hesabı gerekir. Ana ağ henüz hazır değil; ödül veya token tahsisi garanti edilmez.",
+        "pcm": "Ammora don open launchpad building for GIWA Sepolia testnet (chain 91342) with SDK v0.4.4. Approved builders fit qualify for spotlights, follow missions and performance rewards. Builder Code or mission eligibility need own custom domain and active public project X account. Mainnet never ready; reward or token allocation no dey guaranteed."
+      },
+      "publishedAt": "2026-12-28T00:25:22.908Z",
+      "sourceUrl": "https://ammora.org/builders",
+      "sourceLabel": "Official builder program"
     }
   ]
 }
