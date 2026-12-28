@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T10:32:44.851Z",
+  "updatedAt": "2026-12-28T22:31:39.379Z",
   "notifications": [
     {
       "project": "variational",
@@ -441,6 +441,26 @@
       "publishedAt": "2026-12-28T00:25:22.908Z",
       "sourceUrl": "https://ammora.org/builders",
       "sourceLabel": "Official builder program"
+    },
+    {
+      "id": "news-flop-sdk-0191-20261228",
+      "kind": "news",
+      "project": "flop",
+      "title": {
+        "en": "FLOP releases SDK 0.19.1 with miner fee and offer-selection updates",
+        "fa": "فلوپ نسخه ۰٫۱۹٫۱ SDK را با تغییرات کارمزد ماینر و انتخاب پیشنهاد منتشر کرد",
+        "tr": "FLOP, madenci işlem ücreti ve teklif seçimi güncellemeleriyle SDK 0.19.1'i yayımladı",
+        "pcm": "FLOP release SDK 0.19.1 with miner fee and offer selection updates"
+      },
+      "description": {
+        "en": "The official release improves model-metadata preflight, adds fee-based transaction tips for the broker and miner worker, and preserves server offer ordering when a soft lease is returned. Wallet transactions remain tip-free. This is an SDK update, not a new earning opportunity or token announcement.",
+        "fa": "نسخه رسمی بررسی اولیه فراداده مدل را بهبود می‌دهد، انعام تراکنش متناسب با کارمزد را برای واسط و پردازشگر ماینر اضافه می‌کند و در صورت دریافت رزرو موقت، ترتیب پیشنهادهای سرور را حفظ می‌کند. تراکنش‌های کیف پول همچنان بدون انعام هستند. این به‌روزرسانی SDK است و فرصت کسب درآمد یا اعلام توکن جدیدی نیست.",
+        "tr": "Resmî sürüm model meta verilerinin ön kontrolünü iyileştiriyor, aracı ve madenci işçisi için işlem ücretine göre bahşiş ekliyor ve geçici rezervasyon döndüğünde sunucunun teklif sırasını koruyor. Cüzdan işlemleri bahşişsiz kalıyor. Bu bir SDK güncellemesidir; yeni bir kazanç fırsatı veya token duyurusu değildir.",
+        "pcm": "Di official release improve model metadata check before setup, add transaction tips based on fees for di broker and miner worker, and keep server offer order when server return temporary reservation. Wallet transactions still no get tip. Dis na SDK update, no be new earning opportunity or token announcement."
+      },
+      "publishedAt": "2026-12-28T19:36:01Z",
+      "sourceUrl": "https://github.com/flop-labs/network/releases/tag/sdk%2Fv0.19.1",
+      "sourceLabel": "Official project announcement"
     }
   ]
 }
