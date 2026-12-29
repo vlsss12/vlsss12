@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:13:32.269Z",
+  "updatedAt": "2026-12-29T17:01:28.382Z",
   "notifications": [
     {
       "project": "variational",
@@ -500,6 +500,26 @@
       },
       "publishedAt": "2026-12-28T00:39:28.075Z",
       "sourceUrl": "https://x.com/orbinumnetwork/status/2137347665348481107",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-flop-cli-0150-20261229",
+      "kind": "news",
+      "project": "flop",
+      "title": {
+        "en": "FLOP CLI v0.15.0 updates model qualification and validator onboarding",
+        "fa": "نسخه CLI ۰٫۱۵٫۰ فلوپ، ارزیابی مدل و راه‌اندازی اعتبارسنج را به‌روز کرد",
+        "tr": "FLOP CLI v0.15.0 model yeterlilik sürecini ve doğrulayıcı kurulumunu güncelledi",
+        "pcm": "FLOP CLI v0.15.0 update model qualification and validator onboarding"
+      },
+      "description": {
+        "en": "The official CLI release adds model release planning and metadata preflight for pinned checkpoints and private GPU trials. New testnet validator joins use bundle 0.5.0-testnet.10 with DA v0.1.899; existing joins can resume with older bundles. Catalog qualification still requires finalized measured data, registered-weight lease and a ready GPU session. This release does not announce new rewards, a token launch or expanded Mac eligibility.",
+        "fa": "نسخه رسمی CLI برنامه‌ریزی انتشار مدل و بررسی اولیه فراداده برای نقاط بازیابی ثابت و آزمایش‌های خصوصی GPU را اضافه کرد. اعتبارسنج‌های جدید تست‌نت از بسته 0.5.0-testnet.10 همراه DA v0.1.899 استفاده می‌کنند؛ اعتبارسنج‌های قبلی می‌توانند با بسته‌های قدیمی ادامه دهند. تأیید مدل برای کاتالوگ همچنان به داده اندازه‌گیری‌شده نهایی، اجاره وزن‌های ثبت‌شده و نشست آماده GPU نیاز دارد. این نسخه پاداش جدید، عرضه توکن یا گسترش شرایط مک را اعلام نمی‌کند.",
+        "tr": "Resmî CLI sürümü, sabit model kontrol noktaları ve özel GPU denemeleri için model yayımlama planlaması ve ön metadata kontrolü ekledi. Yeni testnet doğrulayıcı katılımları DA v0.1.899 ile 0.5.0-testnet.10 paketini kullanır; mevcut katılımlar eski paketlerle sürdürülebilir. Katalog yeterliliği için kesinleşmiş ölçüm verileri, kayıtlı ağırlık kiralaması ve hazır GPU oturumu hâlâ gereklidir. Sürüm yeni ödül, token lansmanı veya genişletilmiş Mac uygunluğu duyurmuyor.",
+        "pcm": "Official CLI release add model release planning and upfront metadata checks for pinned checkpoints and private GPU trials. New testnet validator joins use bundle 0.5.0-testnet.10 with DA v0.1.899; existing joins fit continue with older bundles. Catalog qualification still need finalized measured data, registered weights lease and ready GPU session. Dis release no announce new rewards, token launch or wider Mac eligibility."
+      },
+      "publishedAt": "2026-12-29T15:46:46Z",
+      "sourceUrl": "https://github.com/flop-labs/network/releases/tag/cli%2Fv0.15.0",
       "sourceLabel": "Official project announcement"
     }
   ]
