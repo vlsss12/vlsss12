@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T22:31:39.379Z",
+  "updatedAt": "2026-12-29T02:31:50.368Z",
   "notifications": [
     {
       "project": "variational",
@@ -460,6 +460,26 @@
       },
       "publishedAt": "2026-12-28T19:36:01Z",
       "sourceUrl": "https://github.com/flop-labs/network/releases/tag/sdk%2Fv0.19.1",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-variational-omni-arc-testnet-20261228",
+      "kind": "news",
+      "project": "variational",
+      "title": {
+        "en": "Variational begins the Omni migration on Arc testnet",
+        "fa": "واریشنال مهاجرت Omni را روی تست‌نت Arc آغاز کرد",
+        "tr": "Variational, Omni geçişini Arc testnet üzerinde başlattı",
+        "pcm": "Variational start Omni migration for Arc testnet"
+      },
+      "description": {
+        "en": "New Omni testnet accounts are now created on Arc, with test USDC deposits supported from Arc testnet and Arbitrum Sepolia, among others. The team plans to roll this phase out to mainnet in the coming days; existing Omni accounts are unaffected in this phase. The official testnet is omni.testnet.variational.io. Testnet activity does not establish eligibility for rewards or airdrops.",
+        "fa": "حساب‌های تازه Omni در تست‌نت اکنون روی Arc ایجاد می‌شوند و واریز USDC آزمایشی از تست‌نت Arc و Arbitrum Sepolia و شبکه‌های دیگر پشتیبانی می‌شود. تیم قصد دارد این مرحله را در روزهای آینده روی شبکه اصلی اجرا کند؛ حساب‌های فعلی Omni در این مرحله تحت تأثیر قرار نمی‌گیرند. تست‌نت رسمی omni.testnet.variational.io است. فعالیت تست‌نت به معنای واجد شرایط بودن برای پاداش یا ایردراپ نیست.",
+        "tr": "Yeni Omni testnet hesapları artık Arc üzerinde oluşturuluyor; Arc testnet ve Arbitrum Sepolia gibi ağlardan test USDC yatırılabiliyor. Ekip bu aşamayı önümüzdeki günlerde ana ağa taşımayı planlıyor; mevcut Omni hesapları bu aşamadan etkilenmiyor. Resmî testnet omni.testnet.variational.io adresinde. Testnet etkinliği ödül veya airdrop uygunluğunu kanıtlamaz.",
+        "pcm": "New Omni testnet accounts don dey created for Arc, with test USDC deposits from Arc testnet, Arbitrum Sepolia and other networks. Di team plan to move dis phase to mainnet for di coming days; existing Omni accounts no go change for dis phase. Official testnet na omni.testnet.variational.io. Testnet activity no guarantee reward or airdrop eligibility."
+      },
+      "publishedAt": "2026-12-28T18:32:03.049Z",
+      "sourceUrl": "https://x.com/variational_io/status/2137617589673377983",
       "sourceLabel": "Official project announcement"
     }
   ]
