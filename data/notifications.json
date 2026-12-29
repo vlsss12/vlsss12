@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T02:31:50.368Z",
+  "updatedAt": "2026-12-29T12:13:32.269Z",
   "notifications": [
     {
       "project": "variational",
@@ -480,6 +480,26 @@
       },
       "publishedAt": "2026-12-28T18:32:03.049Z",
       "sourceUrl": "https://x.com/variational_io/status/2137617589673377983",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-orbinum-genesis-verification-deadline-20261228",
+      "kind": "news",
+      "project": "orbinum",
+      "title": {
+        "en": "Orbinum Genesis pool: account verification closes December 31",
+        "fa": "مهلت تأیید حساب برای استخر Genesis اوربینوم ۳۱ دسامبر است",
+        "tr": "Orbinum Genesis havuzu: hesap doğrulama son tarihi 31 Aralık",
+        "pcm": "Orbinum Genesis pool: account verification deadline na December 31"
+      },
+      "description": {
+        "en": "Orbinum reminded users that credits earned through Dec 31, 2026 share a Genesis pool of up to 9.5 million ORB. Active accounts must have Google, wallet, Discord, Telegram and X fully linked by Dec 31 at 23:59 UTC. Rewards depend on eligible credits (maximum 0.25 ORB per credit); at least 150 total Season 1 credits and good standing are required by season end. No individual amount or TGE date is guaranteed; 20% unlocks at TGE and the rest over six months. Review official rules at docs.orbinum.network/community/orb-credits.",
+        "fa": "اوربینوم یادآوری کرد اعتبارهای ثبت‌شده تا ۳۱ دسامبر ۲۰۲۶ از استخر Genesis با سقف ۹٫۵ میلیون ORB سهم می‌گیرند. حساب فعال باید تا ساعت ۲۳:۵۹ UTC همان روز، گوگل، کیف پول، دیسکورد، تلگرام و ایکس را کامل متصل و تأیید کند. پاداش به اعتبار واجد شرایط بستگی دارد (حداکثر ۰٫۲۵ ORB به ازای هر اعتبار)؛ تا پایان فصل اول حداقل ۱۵۰ اعتبار و حساب خوش‌سابقه لازم است. مبلغ فردی و تاریخ TGE تضمین نشده؛ ۲۰٪ در TGE و بقیه طی شش ماه آزاد می‌شود. قوانین رسمی در docs.orbinum.network/community/orb-credits.",
+        "tr": "Orbinum, 31 Aralık 2026'ya kadar kazanılan kredilerin en fazla 9,5 milyon ORB'lik Genesis havuzunu paylaşacağını hatırlattı. Aktif hesaplarda Google, cüzdan, Discord, Telegram ve X bağlantıları 31 Aralık 23:59 UTC'ye kadar tamamen doğrulanmalıdır. Ödül uygun kredilere bağlıdır (kredi başına azami 0,25 ORB); sezon sonunda toplam en az 150 Sezon 1 kredisi ve iyi durumdaki hesap gerekir. Kişisel ödül tutarı veya TGE tarihi garanti değildir; %20 TGE'de, kalanı altı ayda açılır. Resmî kurallar: docs.orbinum.network/community/orb-credits.",
+        "pcm": "Orbinum remind users say credits earned reach Dec 31, 2026 go share Genesis pool of up to 9.5 million ORB. Active accounts must link and verify Google, wallet, Discord, Telegram and X before Dec 31 23:59 UTC. Reward depend on eligible credits (maximum 0.25 ORB per credit); at least 150 total Season 1 credits and account in good standing dey required by season end. No individual amount or TGE date dey guaranteed; 20% unlock for TGE, di rest over six months. Official rules: docs.orbinum.network/community/orb-credits."
+      },
+      "publishedAt": "2026-12-28T00:39:28.075Z",
+      "sourceUrl": "https://x.com/orbinumnetwork/status/2137347665348481107",
       "sourceLabel": "Official project announcement"
     }
   ]
