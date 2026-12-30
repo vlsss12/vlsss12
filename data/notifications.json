@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:01:01.468Z",
+  "updatedAt": "2026-12-30T10:26:08.597Z",
   "notifications": [
     {
       "project": "variational",
@@ -541,6 +541,26 @@
       "publishedAt": "2026-12-30T07:25:00Z",
       "sourceUrl": "https://github.com/iceroot-network/heartwood-core/releases/tag/v0.2.3-testnet.1",
       "sourceLabel": "Official IceRoot release (minute precision)"
+    },
+    {
+      "id": "news-maroo-testnet-reset-20261230",
+      "kind": "news",
+      "project": "maroo",
+      "title": {
+        "en": "Maroo testnet reset complete: use the new chain ID",
+        "fa": "ریست تست‌نت Maroo کامل شد؛ از شناسه شبکه جدید استفاده کنید",
+        "tr": "Maroo testnet sıfırlaması tamamlandı: yeni zincir kimliğini kullanın",
+        "pcm": "Maroo testnet reset don complete: use di new chain ID"
+      },
+      "description": {
+        "en": "Maroo's official December 30 update confirms the testnet reset and chain ID change from 450815 to 4100101. RPC and ERC-8004 registry addresses remain unchanged; the eight Maroo precompile addresses now start with 0x0410. Wallet users should replace the old network in their wallet with the new testnet, request fresh test tOKRW and repeat testnet KYC if needed. Developers should update their code and packages (@maroo-chain/viem 0.10.0, contracts 0.3.0, mcp 0.1.7), redeploy contracts and PCL policies and re-register agents as applicable. Existing wallet addresses and keys are unchanged. This is a testnet reset, not a mainnet launch or an airdrop announcement. Follow the official post and current documentation.",
+        "fa": "طبق اطلاعیه رسمی Maroo در ۳۰ دسامبر، ریست تست‌نت کامل شده و شناسه شبکه از 450815 به 4100101 تغییر کرده است. RPC و آدرس‌های رجیستری ERC-8004 ثابت مانده‌اند؛ هشت آدرس precompile مارو اکنون با 0x0410 شروع می‌شوند. کاربران باید شبکه قدیمی را در کیف پول با تست‌نت جدید جایگزین کنند، tOKRW آزمایشی تازه بگیرند و در صورت نیاز KYC آزمایشی را دوباره انجام دهند. توسعه‌دهندگان باید کد و بسته‌ها (@maroo-chain/viem 0.10.0، contracts 0.3.0، mcp 0.1.7) را به‌روز کنند و در صورت کاربرد، قراردادها و سیاست‌های PCL را دوباره مستقر کرده و عامل‌ها را مجدداً ثبت کنند. آدرس و کلید کیف پول قبلی تغییری نکرده است. این ریست تست‌نت است، نه راه‌اندازی مین‌نت یا اعلام ایردراپ. اطلاعیه و مستندات رسمی را دنبال کنید.",
+        "tr": "Maroo'nun 30 Aralık tarihli resmî duyurusu testnet sıfırlamasını ve zincir kimliğinin 450815'ten 4100101'e değiştiğini doğruluyor. RPC ve ERC-8004 kayıt adresleri değişmedi; sekiz Maroo precompile adresi artık 0x0410 ile başlıyor. Kullanıcılar eski ağı yeni testnet ile değiştirmeli, yeni test tOKRW almalı ve gerekirse testnet KYC işlemini tekrarlamalı. Geliştiriciler kodlarını ve paketlerini (@maroo-chain/viem 0.10.0, contracts 0.3.0, mcp 0.1.7) güncellemeli; ilgili sözleşmeleri ve PCL politikalarını yeniden dağıtmalı, ajanlarını yeniden kaydetmeli. Mevcut cüzdan adresleri ve anahtarları değişmedi. Bu bir testnet sıfırlamasıdır; mainnet lansmanı veya airdrop duyurusu değildir. Resmî duyuruyu ve güncel belgeleri takip edin.",
+        "pcm": "Maroo official December 30 update confirm testnet reset and chain ID change from 450815 to 4100101. RPC and ERC-8004 registry addresses no change; di eight Maroo precompile addresses now start with 0x0410. Wallet users suppose replace old network with new testnet, collect fresh test tOKRW and repeat testnet KYC if e necessary. Developers suppose update code and packages (@maroo-chain/viem 0.10.0, contracts 0.3.0, mcp 0.1.7), redeploy contracts and PCL policies and register agents again as applicable. Existing wallet addresses and keys no change. Na testnet reset, no be mainnet launch or airdrop announcement. Follow di official post and current docs."
+      },
+      "publishedAt": "2026-12-30T10:21:42.337Z",
+      "sourceUrl": "https://x.com/maroo_io/status/2138218965994443197",
+      "sourceLabel": "Official project announcement"
     }
   ]
 }
