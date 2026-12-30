@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:01:28.382Z",
+  "updatedAt": "2026-12-30T08:01:01.468Z",
   "notifications": [
     {
       "project": "variational",
@@ -521,6 +521,26 @@
       "publishedAt": "2026-12-29T15:46:46Z",
       "sourceUrl": "https://github.com/flop-labs/network/releases/tag/cli%2Fv0.15.0",
       "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-iceroot-heartwood-testnet-v023-20261230",
+      "kind": "news",
+      "project": "iceroot",
+      "title": {
+        "en": "IceRoot recommends upgrading to Heartwood Core v0.2.3-testnet.1",
+        "fa": "آیس‌روت به‌روزرسانی Heartwood Core به نسخه v0.2.3-testnet.1 را توصیه کرد",
+        "tr": "IceRoot, Heartwood Core v0.2.3-testnet.1 sürümüne yükseltmeyi öneriyor",
+        "pcm": "IceRoot recommend upgrade to Heartwood Core v0.2.3-testnet.1"
+      },
+      "description": {
+        "en": "The December 30 official release addresses security issues and speeds up large-block processing. Testnet relay, sentry, forger, validator and indexer operators are strongly encouraged to update promptly using the official release guidance. There is no activation height, deadline, consensus-rule change or new index rebuild requirement. This release does not announce token rewards or a mainnet launch.",
+        "fa": "نسخه رسمی ۳۰ دسامبر مشکلات امنیتی را برطرف می‌کند و پردازش بلوک‌های بزرگ را سریع‌تر می‌کند. به اپراتورهای رله، sentry، forger، اعتبارسنج و indexer تست‌نت اکیداً توصیه شده طبق راهنمای رسمی در اولین فرصت به‌روزرسانی کنند. ارتفاع فعال‌سازی، مهلت، تغییر قواعد اجماع یا الزام جدید به بازسازی ایندکس وجود ندارد. این نسخه پاداش توکن یا راه‌اندازی مین‌نت را اعلام نمی‌کند.",
+        "tr": "30 Aralık tarihli resmî sürüm güvenlik sorunlarını gideriyor ve büyük blokların işlenmesini hızlandırıyor. Testnet relay, sentry, forger, doğrulayıcı ve indexer operatörlerine resmî sürüm kılavuzuyla en kısa sürede güncelleme yapmaları önemle öneriliyor. Aktivasyon yüksekliği, son tarih, konsensüs kuralı değişikliği veya yeni indeks oluşturma zorunluluğu yok. Bu sürüm token ödülü ya da mainnet lansmanı duyurmuyor.",
+        "pcm": "Di official December 30 release address security issues and make large-block processing faster. Testnet relay, sentry, forger, validator and indexer operators suppose upgrade soon with di official release guide. No activation height, deadline, consensus rule change or new requirement to rebuild index. Dis release no announce token rewards or mainnet launch."
+      },
+      "publishedAt": "2026-12-30T07:25:00Z",
+      "sourceUrl": "https://github.com/iceroot-network/heartwood-core/releases/tag/v0.2.3-testnet.1",
+      "sourceLabel": "Official IceRoot release (minute precision)"
     }
   ]
 }
