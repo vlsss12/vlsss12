@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T10:26:08.597Z",
+  "updatedAt": "2026-12-31T05:31:09.979Z",
   "notifications": [
     {
       "project": "variational",
@@ -560,6 +560,26 @@
       },
       "publishedAt": "2026-12-30T10:21:42.337Z",
       "sourceUrl": "https://x.com/maroo_io/status/2138218965994443197",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-flop-testnet-runtime-1014062-20261231",
+      "kind": "news",
+      "project": "flop",
+      "title": {
+        "en": "FLOP adds testnet runtime 1014062 support to its CLI and SDKs",
+        "fa": "ابزارهای توسعهٔ FLOP از نسخهٔ 1014062 تست‌نت پشتیبانی می‌کنند",
+        "tr": "FLOP’un CLI ve SDK’larına 1014062 test ağı sürümü desteği geldi",
+        "pcm": "FLOP CLI and SDKs now support testnet runtime 1014062"
+      },
+      "description": {
+        "en": "CLI 0.15.1 can connect and sign transactions on runtime 1014062 and still supports 1014049, 1014057 and 1014058. SDK 0.20.0 and Python SDK 0.9.0 support the same testnet upgrade. Both SDKs skip versions 1014059 to 1014061.",
+        "fa": "با CLI نسخهٔ 0.15.1 می‌توان به شبکه با نسخهٔ اجرایی 1014062 وصل شد و تراکنش‌ها را امضا کرد. پشتیبانی از نسخه‌های 1014049، 1014057 و 1014058 هم ادامه دارد. SDK نسخهٔ 0.20.0 و Python SDK نسخهٔ 0.9.0 از همین ارتقای تست‌نت پشتیبانی می‌کنند، اما نسخه‌های 1014059 تا 1014061 را پوشش نمی‌دهند.",
+        "tr": "CLI 0.15.1, 1014062 sürümünde ağa bağlanmayı ve işlem imzalamayı sağlıyor. 1014049, 1014057 ve 1014058 desteği de sürüyor. SDK 0.20.0 ve Python SDK 0.9.0 aynı test ağı güncellemesini destekliyor. 1014059 ile 1014061 arasındaki sürümler her iki SDK’da da kapsam dışında.",
+        "pcm": "With CLI 0.15.1, you fit connect and sign transactions for runtime 1014062. E still support 1014049, 1014057 and 1014058. SDK 0.20.0 and Python SDK 0.9.0 support di same testnet upgrade, but neither one support versions 1014059 to 1014061."
+      },
+      "publishedAt": "2026-12-31T03:47:51Z",
+      "sourceUrl": "https://github.com/flop-labs/network/releases/tag/cli%2Fv0.15.1",
       "sourceLabel": "Official project announcement"
     }
   ]
