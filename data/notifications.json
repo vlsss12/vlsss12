@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T06:01:03.936Z",
+  "updatedAt": "2027-01-01T14:32:18.183Z",
   "notifications": [
     {
       "project": "variational",
@@ -600,6 +600,26 @@
       },
       "publishedAt": "2026-12-31T02:25:34.500Z",
       "sourceUrl": "https://x.com/variational_io/status/2138461531667079321",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-flop-testnet-miner-fee-difference-20270101",
+      "kind": "news",
+      "project": "flop",
+      "title": {
+        "en": "FLOP refunds 17.6 million test tokens to 2,042 miners",
+        "fa": "FLOP به ۲٬۰۴۲ ماینر، ۱۷٫۶ میلیون توکن آزمایشی برگرداند",
+        "tr": "FLOP, 2.042 madenciye 17,6 milyon test tokeni iade etti",
+        "pcm": "FLOP don return 17.6 million test tokens to 2,042 miners"
+      },
+      "description": {
+        "en": "Over four days, these miners paid more in fees than they earned from AI inference and block rewards combined. FLOP Labs reimbursed the difference. The next block reward is separate. Test tokens have no monetary value.",
+        "fa": "کارمزد این ماینرها در چهار روز از مجموع درآمدشان از اجرای مدل‌های هوش مصنوعی و پاداش بلاک بیشتر بود. تیم FLOP مابه‌التفاوت را برگرداند. پاداش بلاک بعدی جداگانه پرداخت می‌شود. توکن‌های آزمایشی ارزش پولی ندارند.",
+        "tr": "Bu madencilerin dört günde ödediği ücretler, yapay zekâ modellerini çalıştırarak kazandıkları tutar ile blok ödüllerinin toplamını aştı. FLOP Labs aradaki farkı iade etti. Bir sonraki blok ödülü ayrıca ödenecek. Test tokenlerinin parasal değeri yok.",
+        "pcm": "For four days, wetin these miners pay as fees pass wetin dem earn from running AI models and block rewards put together. FLOP Labs don pay dem back the difference. Dem go still get the next block reward separately. Test tokens no get money value."
+      },
+      "publishedAt": "2027-01-01T09:21:55.970Z",
+      "sourceUrl": "https://x.com/flop_labs/status/2138928699412267163",
       "sourceLabel": "Official project announcement"
     }
   ]
