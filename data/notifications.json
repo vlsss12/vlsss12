@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T14:32:18.183Z",
+  "updatedAt": "2027-01-01T21:43:17.551Z",
   "notifications": [
     {
       "project": "variational",
@@ -621,6 +621,26 @@
       "publishedAt": "2027-01-01T09:21:55.970Z",
       "sourceUrl": "https://x.com/flop_labs/status/2138928699412267163",
       "sourceLabel": "Official project announcement"
+    },
+    {
+      "project": "asi-chain",
+      "id": "news-asi-chain-testnet-node-20261231",
+      "kind": "news",
+      "publishedAt": "2026-12-31T11:36:48Z",
+      "sourceUrl": "https://github.com/asi-alliance/asi-chain-rust-node/releases/tag/v0.4.46-testnet.20261230-e76231e",
+      "sourceLabel": "ASI Alliance · GitHub",
+      "title": {
+        "en": "ASI:Chain updates how testnet nodes track transactions",
+        "fa": "پیگیری تراکنش‌ها در نسخهٔ جدید نود تست‌نت ASI:Chain",
+        "tr": "ASI:Chain test ağı düğümlerinde işlem takibini güncelledi",
+        "pcm": "ASI:Chain update how testnet nodes dey track transactions"
+      },
+      "description": {
+        "en": "The new Rust node can look up a contract deployment in finalized history even when older block data is missing. ASI Alliance recommends this build for new observers and external testnet validators. The release does not announce an airdrop.",
+        "fa": "نسخهٔ جدید نود Rust حتی وقتی داده‌های بعضی بلاک‌های قدیمی در دسترس نیست، می‌تواند وضعیت دیپلوی قرارداد را در سوابق نهایی‌شده بررسی کند. ASI Alliance این نسخه را به نودهای ناظر جدید و اعتبارسنج‌های بیرونی تست‌نت پیشنهاد کرده است. در این اطلاعیه خبری از ایردراپ نیست.",
+        "tr": "Yeni Rust düğümü, eski blok verileri eksik olsa bile bir sözleşme dağıtımının durumunu kesinleşmiş kayıtlardan kontrol edebiliyor. ASI Alliance bu sürümü yeni gözlemcilere ve harici test ağı doğrulayıcılarına öneriyor. Duyuruda airdrop yok.",
+        "pcm": "The new Rust node fit check whether contract deployment don final, even when some old block data no dey available. ASI Alliance recommend this version for new observers and external testnet validators. Dem no announce any airdrop for this release."
+      }
     }
   ]
 }
