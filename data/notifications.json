@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T05:31:09.979Z",
+  "updatedAt": "2027-01-01T06:01:03.936Z",
   "notifications": [
     {
       "project": "variational",
@@ -580,6 +580,26 @@
       },
       "publishedAt": "2026-12-31T03:47:51Z",
       "sourceUrl": "https://github.com/flop-labs/network/releases/tag/cli%2Fv0.15.1",
+      "sourceLabel": "Official project announcement"
+    },
+    {
+      "id": "news-variational-omni-arc-mainnet-20261231",
+      "kind": "news",
+      "project": "variational",
+      "title": {
+        "en": "New Variational Omni accounts now use Arc mainnet",
+        "fa": "حساب‌های جدید Omni واریشنال روی شبکهٔ اصلی Arc ایجاد می‌شوند",
+        "tr": "Yeni Variational Omni hesapları artık Arc ana ağında açılıyor",
+        "pcm": "Variational don start to open new Omni accounts for Arc mainnet"
+      },
+      "description": {
+        "en": "Omni now accepts USDC deposits from Arc, Arbitrum, Ethereum and Base. Existing accounts stay as they are for now. Variational plans to let these users move their deposits and positions to Arc in the next phase.",
+        "fa": "Omni اکنون واریز USDC از شبکه‌های Arc، آربیتروم، اتریوم و بیس را می‌پذیرد. حساب‌های قبلی فعلاً تغییری نمی‌کنند. واریشنال قصد دارد در مرحلهٔ بعد امکان انتقال سپرده‌ها و موقعیت‌های معاملاتی این کاربران به Arc را فراهم کند.",
+        "tr": "Omni artık Arc, Arbitrum, Ethereum ve Base üzerinden USDC yatırmayı destekliyor. Mevcut hesaplarda şimdilik bir değişiklik yok. Variational, bir sonraki aşamada bu kullanıcıların bakiyelerini ve pozisyonlarını Arc’a taşımasına olanak tanımayı planlıyor.",
+        "pcm": "You fit deposit USDC for Omni from Arc, Arbitrum, Ethereum or Base. If you get Omni account already, nothing change for now. For di next phase, Variational plan to let you move your deposits and trading positions go Arc."
+      },
+      "publishedAt": "2026-12-31T02:25:34.500Z",
+      "sourceUrl": "https://x.com/variational_io/status/2138461531667079321",
       "sourceLabel": "Official project announcement"
     }
   ]
