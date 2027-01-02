@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:43:17.551Z",
+  "updatedAt": "2027-01-02T11:01:54.709Z",
   "notifications": [
     {
       "project": "variational",
@@ -641,6 +641,26 @@
         "tr": "Yeni Rust düğümü, eski blok verileri eksik olsa bile bir sözleşme dağıtımının durumunu kesinleşmiş kayıtlardan kontrol edebiliyor. ASI Alliance bu sürümü yeni gözlemcilere ve harici test ağı doğrulayıcılarına öneriyor. Duyuruda airdrop yok.",
         "pcm": "The new Rust node fit check whether contract deployment don final, even when some old block data no dey available. ASI Alliance recommend this version for new observers and external testnet validators. Dem no announce any airdrop for this release."
       }
+    },
+    {
+      "id": "news-iceroot-heartwood-testnet-v024-20270102",
+      "kind": "news",
+      "project": "iceroot",
+      "title": {
+        "en": "IceRoot sets January 4 deadline for testnet node upgrades",
+        "fa": "مهلت به‌روزرسانی نودهای تست‌نت آیس‌روت تا ۴ ژانویه",
+        "tr": "IceRoot test ağı düğümlerini güncellemek için son tarih 4 Ocak",
+        "pcm": "IceRoot give testnet node operators until January 4 to update"
+      },
+      "description": {
+        "en": "IceRoot asks all testnet operators to install Heartwood Core v0.2.4-testnet.1 by January 4, 2027 at 11:00 UTC ahead of a performance test. The update helps busy relays stay connected and use less memory for large blocks. It changes no consensus rules and requires no index rebuild.",
+        "fa": "آیس‌روت از همهٔ اپراتورهای تست‌نت خواسته پیش از آزمون عملکرد، تا ساعت ۱۱:۰۰ به وقت UTC در ۴ ژانویهٔ ۲۰۲۷، نسخهٔ v0.2.4-testnet.1 از Heartwood Core را نصب کنند. این نسخه به رله‌ها کمک می‌کند هنگام شلوغی متصل بمانند و برای بلوک‌های بزرگ حافظهٔ کمتری مصرف کنند. قواعد اجماع تغییر نمی‌کند و نیازی به بازسازی ایندکس نیست.",
+        "tr": "IceRoot, performans testi öncesinde tüm test ağı operatörlerinden 4 Ocak 2027 saat 11.00 UTC’ye kadar Heartwood Core v0.2.4-testnet.1 sürümünü kurmalarını istiyor. Güncelleme, yoğun çalışan aktarıcıların bağlantıyı korumasına ve büyük bloklarda daha az bellek kullanmasına yardımcı oluyor. Mutabakat kuralları değişmiyor, dizini yeniden oluşturmak gerekmiyor.",
+        "pcm": "IceRoot ask everybody wey dey run testnet node to install Heartwood Core v0.2.4-testnet.1 by 11:00 UTC on January 4, 2027 before dem test how di network dey perform. Di update help relays stay connected when traffic plenty and use less memory for big blocks. Di consensus rules no change, and you no need to rebuild di index."
+      },
+      "publishedAt": "2027-01-02T10:39:03Z",
+      "sourceUrl": "https://github.com/iceroot-network/heartwood-core/releases/tag/v0.2.4-testnet.1",
+      "sourceLabel": "Official project announcement"
     }
   ]
 }
